@@ -1,0 +1,5 @@
+{
+  "name": "BankStatement OCR",
+  "description": "A high-precision bank statement extraction tool that converts PDFs and images into structured CSV data using Gemini 3 Flash Preview.",
+  "requestFramePermissions": []
+}
